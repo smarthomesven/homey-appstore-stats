@@ -1,7 +1,7 @@
 {
-  "totalApps": 1803,
-  "totalDrivers": 7023,
-  "totalDevelopers": 842,
+  "totalApps": 1862,
+  "totalDrivers": 7265,
+  "totalDevelopers": 851,
   "mostFrequentlyUpdatedApp": {
     "appId": "com.eufylife.security",
     "name": "Eufy Security",
@@ -10,7 +10,7 @@
   "topAuthors": [
     {
       "name": "Athom B.V.",
-      "count": 67,
+      "count": 68,
       "verified": true
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "Robin de Gruijter",
-      "count": 20,
+      "count": 21,
       "verified": false
     },
     {
@@ -44,11 +44,6 @@
       "verified": true
     },
     {
-      "name": "Adrian Rockall",
-      "count": 14,
-      "verified": false
-    },
-    {
       "name": "Bretislav Kubesa",
       "count": 14,
       "verified": false
@@ -57,99 +52,104 @@
       "name": "Arie J. Godschalk",
       "count": 14,
       "verified": false
+    },
+    {
+      "name": "Ronny Winkler",
+      "count": 14,
+      "verified": false
     }
   ],
   "authorWithMostApps": [
     "Athom B.V.",
     {
-      "count": 67,
+      "count": 68,
       "verified": true,
       "userId": null
     }
   ],
-  "averageTimeBetweenUpdatesDays": 60.4693209993152,
+  "averageTimeBetweenUpdatesDays": 60.63118676444747,
   "connectivityProtocols": {
-    "lan": 431,
-    "zigbee": 123,
-    "cloud": 392,
-    "matter": 36,
-    "ble": 48,
+    "lan": 452,
+    "zigbee": 124,
+    "cloud": 417,
+    "matter": 37,
+    "ble": 54,
     "zwave": 95,
     "rf433": 30,
     "infrared": 21,
     "rf868": 1
   },
   "averageDriversPerApp": 5,
-  "averageDriversPerAppExact": 4.6295319709953855,
-  "donationPercentage": 39.10149750415973,
+  "averageDriversPerAppExact": 4.636247606892151,
+  "donationPercentage": 38.56068743286789,
   "donationCount": {
-    "withDonation": 705,
-    "total": 1803
+    "withDonation": 718,
+    "total": 1862
   },
-  "appsWithDriversPercentage": 84.08208541320022,
-  "appsWithDriversCount": 1516,
-  "cloudAvailablePercentage": 13.311148086522461,
-  "cloudAvailableCount": 240,
-  "sourceAvailablePercentage": 42.37382140876317,
-  "sourceAvailableCount": 764,
-  "forumTopicPercentage": 44.75873544093178,
-  "forumTopicCount": 807,
-  "issuesUrlPercentage": 43.20576816417083,
-  "issuesUrlCount": 779,
-  "verifiedDevelopersPercentage": 41.68646080760095,
+  "appsWithDriversPercentage": 84.1031149301826,
+  "appsWithDriversCount": 1566,
+  "cloudAvailablePercentage": 12.996777658431794,
+  "cloudAvailableCount": 242,
+  "sourceAvailablePercentage": 42.0515574650913,
+  "sourceAvailableCount": 783,
+  "forumTopicPercentage": 44.951664876476904,
+  "forumTopicCount": 837,
+  "issuesUrlPercentage": 43.12567132116004,
+  "issuesUrlCount": 803,
+  "verifiedDevelopersPercentage": 40.77555816686251,
   "verifiedDevelopersCount": {
-    "verified": 351,
-    "total": 842
+    "verified": 347,
+    "total": 851
   },
   "topCapabilities": [
     {
       "name": "onoff",
-      "count": 2932
+      "count": 3019
     },
     {
       "name": "measure_battery",
-      "count": 1387
+      "count": 1416
     },
     {
       "name": "measure_power",
-      "count": 1233
+      "count": 1271
     },
     {
       "name": "dim",
-      "count": 1210
+      "count": 1234
     },
     {
       "name": "measure_temperature",
-      "count": 1186
+      "count": 1223
     }
   ],
   "categories": {
-    "energy": 272,
-    "lights": 163,
-    "climate": 289,
-    "tools": 386,
-    "appliances": 320,
-    "security": 121,
-    "internet": 147,
-    "music": 47,
-    "video": 35,
+    "energy": 279,
+    "lights": 164,
+    "climate": 301,
+    "tools": 403,
+    "appliances": 330,
+    "security": 128,
+    "internet": 152,
+    "music": 46,
+    "video": 36,
     "localization": 23
   },
   "year2025Recap": {
     "newApps": 228,
-    "newDevelopers": 155,
-    "totalVersionsPublished": 5518,
+    "newDevelopers": 154,
+    "totalVersionsPublished": 5545,
     "mostPopularProtocol": {
       "name": "lan",
-      "count": 62
+      "count": 64
     },
     "mostPopularCategory": {
       "name": "energy",
       "count": 50
     },
     "protocolCounts": {
-      "lan": 62,
-      "cloud": 61,
+      "lan": 64,
+      "cloud": 62,
       "ble": 5,
       "matter": 7,
       "zigbee": 17,
