@@ -73,10 +73,10 @@ function extractCapabilities(drivers) {
   return capabilities;
 }
 
-function isIn2025(dateString) {
+function isIn2026(dateString) {
   if (!dateString) return false;
   const date = new Date(dateString);
-  return date.getFullYear() === 2025;
+  return date.getFullYear() === 2026;
 }
 
 function analyzeData() {
@@ -106,8 +106,8 @@ function analyzeData() {
     totalDevelopers: 0,
     averageTimeBetweenUpdates: [],
     
-    // 2025 recap stats
-    year2025: {
+    // 2026 recap stats
+    year2026: {
       newApps: 0,
       newDevelopers: new Set(),
       allDevelopers: new Set(),
@@ -127,9 +127,9 @@ function analyzeData() {
     
     if (!liveBuild) return;
     
-    // Check if app was created in 2025
+    // Check if app was created in 2026
     const changelogPath = path.join(changelogsDir, file);
-    let isNewIn2025 = false;
+    let isNewIn2026 = false;
     if (fs.existsSync(changelogPath)) {
       const changelog = readJSON(changelogPath);
       if (changelog) {
@@ -137,16 +137,16 @@ function analyzeData() {
         if (versions.length > 0) {
           const sortedVersions = versions.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
           const firstVersion = sortedVersions[0];
-          if (isIn2025(firstVersion.createdAt)) {
-            isNewIn2025 = true;
-            stats.year2025.newApps++;
+          if (isIn2026(firstVersion.createdAt)) {
+            isNewIn2026 = true;
+            stats.year2026.newApps++;
           }
         }
         
-        // Count total versions published in 2025
+        // Count total versions published in 2026
         versions.forEach(v => {
-          if (isIn2025(v.createdAt)) {
-            stats.year2025.totalVersionsPublished++;
+          if (isIn2026(v.createdAt)) {
+            stats.year2026.totalVersionsPublished++;
           }
         });
       }
@@ -167,11 +167,11 @@ function analyzeData() {
       stats.authorStats[authorName].count++;
       
       // Track all developers
-      stats.year2025.allDevelopers.add(authorId);
+      stats.year2026.allDevelopers.add(authorId);
       
-      // Track new developers in 2025
-      if (isNewIn2025) {
-        stats.year2025.newDevelopers.add(authorId);
+      // Track new developers in 2026
+      if (isNewIn2026) {
+        stats.year2026.newDevelopers.add(authorId);
       }
     }
     
@@ -189,9 +189,9 @@ function analyzeData() {
       connectivity.forEach(protocol => {
         stats.connectivityProtocols[protocol] = (stats.connectivityProtocols[protocol] || 0) + 1;
         
-        // Track protocols for new apps in 2025
-        if (isNewIn2025) {
-          stats.year2025.protocolCounts[protocol] = (stats.year2025.protocolCounts[protocol] || 0) + 1;
+        // Track protocols for new apps in 2026
+        if (isNewIn2026) {
+          stats.year2026.protocolCounts[protocol] = (stats.year2026.protocolCounts[protocol] || 0) + 1;
         }
       });
       
@@ -215,9 +215,9 @@ function analyzeData() {
     if (liveBuild.category) {
       stats.categoryCounts[liveBuild.category] = (stats.categoryCounts[liveBuild.category] || 0) + 1;
       
-      // Track categories for new apps in 2025
-      if (isNewIn2025) {
-        stats.year2025.categoryCounts[liveBuild.category] = (stats.year2025.categoryCounts[liveBuild.category] || 0) + 1;
+      // Track categories for new apps in 2026
+      if (isNewIn2026) {
+        stats.year2026.categoryCounts[liveBuild.category] = (stats.year2026.categoryCounts[liveBuild.category] || 0) + 1;
       }
     }
     
@@ -270,11 +270,11 @@ function analyzeData() {
   // Get unique developer count
   const uniqueDevelopers = new Set(Object.values(stats.authorStats).map(a => a.userId).filter(id => id));
   
-  // Find most popular protocol and category in 2025
-  const mostPopularProtocol2025 = Object.entries(stats.year2025.protocolCounts)
+  // Find most popular protocol and category in 2026
+  const mostPopularProtocol2026 = Object.entries(stats.year2026.protocolCounts)
     .sort((a, b) => b[1] - a[1])[0];
   
-  const mostPopularCategory2025 = Object.entries(stats.year2025.categoryCounts)
+  const mostPopularCategory2026 = Object.entries(stats.year2026.categoryCounts)
     .sort((a, b) => b[1] - a[1])[0];
   
   // Calculate derived statistics
@@ -321,21 +321,21 @@ function analyzeData() {
       .map(([name, count]) => ({ name, count })),
     categories: stats.categoryCounts,
     
-    // 2025 Recap
-    year2025Recap: {
-      newApps: stats.year2025.newApps,
-      newDevelopers: stats.year2025.newDevelopers.size,
-      totalVersionsPublished: stats.year2025.totalVersionsPublished,
-      mostPopularProtocol: mostPopularProtocol2025 ? {
-        name: mostPopularProtocol2025[0],
-        count: mostPopularProtocol2025[1]
+    // 2026 Recap
+    year2026Recap: {
+      newApps: stats.year2026.newApps,
+      newDevelopers: stats.year2026.newDevelopers.size,
+      totalVersionsPublished: stats.year2026.totalVersionsPublished,
+      mostPopularProtocol: mostPopularProtocol2026 ? {
+        name: mostPopularProtocol2026[0],
+        count: mostPopularProtocol2026[1]
       } : null,
-      mostPopularCategory: mostPopularCategory2025 ? {
-        name: mostPopularCategory2025[0],
-        count: mostPopularCategory2025[1]
+      mostPopularCategory: mostPopularCategory2026 ? {
+        name: mostPopularCategory2026[0],
+        count: mostPopularCategory2026[1]
       } : null,
-      protocolCounts: stats.year2025.protocolCounts,
-      categoryCounts: stats.year2025.categoryCounts
+      protocolCounts: stats.year2026.protocolCounts,
+      categoryCounts: stats.year2026.categoryCounts
     }
   };
   
@@ -360,9 +360,9 @@ console.log(`- Average time between updates: ${results.averageTimeBetweenUpdates
 console.log(`- Average drivers per app: ${results.averageDriversPerApp}`);
 console.log(`- Apps with donation option: ${results.donationPercentage.toFixed(1)}%`);
 console.log(`- Apps available on Cloud: ${results.cloudAvailablePercentage.toFixed(1)}%`);
-console.log(`\n=== 2025 Year Recap ===`);
-console.log(`- New apps in 2025: ${results.year2025Recap.newApps}`);
-console.log(`- New developers in 2025: ${results.year2025Recap.newDevelopers}`);
-console.log(`- Total versions published in 2025: ${results.year2025Recap.totalVersionsPublished}`);
-console.log(`- Most popular protocol in new apps: ${results.year2025Recap.mostPopularProtocol?.name} (${results.year2025Recap.mostPopularProtocol?.count} apps)`);
-console.log(`- Most popular category in new apps: ${results.year2025Recap.mostPopularCategory?.name} (${results.year2025Recap.mostPopularCategory?.count} apps)`);
+console.log(`\n=== 2026 Year Recap ===`);
+console.log(`- New apps in 2026: ${results.year2026Recap.newApps}`);
+console.log(`- New developers in 2026: ${results.year2026Recap.newDevelopers}`);
+console.log(`- Total versions published in 2026: ${results.year2026Recap.totalVersionsPublished}`);
+console.log(`- Most popular protocol in new apps: ${results.year2026Recap.mostPopularProtocol?.name} (${results.year2026Recap.mostPopularProtocol?.count} apps)`);
+console.log(`- Most popular category in new apps: ${results.year2026Recap.mostPopularCategory?.name} (${results.year2026Recap.mostPopularCategory?.count} apps)`);

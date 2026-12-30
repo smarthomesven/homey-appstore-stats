@@ -215,9 +215,9 @@
         <div id="loading" class="loading">Loading data...</div>
         <div id="error" class="error" style="display: none;"></div>
         <div id="content" style="display: none;">
-            <!-- 2025 Year Recap -->
+            <!-- 2026 Year Recap -->
             <div class="year-recap" style="display: none;">
-                <h2>🎉2025 Recap</h2>
+                <h2>🎉2026 Recap</h2>
                 <div class="year-recap-grid">
                     <div class="year-stat">
                         <div class="year-stat-label">New Apps</div>
@@ -365,23 +365,23 @@
             document.getElementById('loading').style.display = 'none';
             document.getElementById('content').style.display = 'block';
             
-            // 2025 Year Recap
-            if (data.year2025Recap) {
-                document.getElementById('recap-newApps').textContent = data.year2025Recap.newApps;
-                document.getElementById('recap-newDevs').textContent = data.year2025Recap.newDevelopers;
-                document.getElementById('recap-versions').textContent = data.year2025Recap.totalVersionsPublished;
+            // 2026 Year Recap
+            if (data.year2026Recap) {
+                document.getElementById('recap-newApps').textContent = data.year2026Recap.newApps;
+                document.getElementById('recap-newDevs').textContent = data.year2026Recap.newDevelopers;
+                document.getElementById('recap-versions').textContent = data.year2026Recap.totalVersionsPublished;
                 
-                if (data.year2025Recap.mostPopularProtocol) {
-                    document.getElementById('recap-protocol').textContent = data.year2025Recap.mostPopularProtocol.name;
-                    document.getElementById('recap-protocol-count').textContent = `${data.year2025Recap.mostPopularProtocol.count} apps`;
+                if (data.year2026Recap.mostPopularProtocol) {
+                    document.getElementById('recap-protocol').textContent = data.year2026Recap.mostPopularProtocol.name;
+                    document.getElementById('recap-protocol-count').textContent = `${data.year2026Recap.mostPopularProtocol.count} apps`;
                 } else {
                     document.getElementById('recap-protocol').textContent = 'N/A';
                     document.getElementById('recap-protocol-count').textContent = '';
                 }
                 
-                if (data.year2025Recap.mostPopularCategory) {
-                    document.getElementById('recap-category').textContent = data.year2025Recap.mostPopularCategory.name;
-                    document.getElementById('recap-category-count').textContent = `${data.year2025Recap.mostPopularCategory.count} apps`;
+                if (data.year2026Recap.mostPopularCategory) {
+                    document.getElementById('recap-category').textContent = data.year2026Recap.mostPopularCategory.name;
+                    document.getElementById('recap-category-count').textContent = `${data.year2026Recap.mostPopularCategory.count} apps`;
                 } else {
                     document.getElementById('recap-category').textContent = 'N/A';
                     document.getElementById('recap-category-count').textContent = '';
