@@ -321,6 +321,37 @@ function analyzeData() {
       .map(([name, count]) => ({ name, count })),
     categories: stats.categoryCounts,
     
+    // 2025 recap stats
+    year2025Recap: {
+      newApps: 205,
+      newDevelopers: 148,
+      totalVersionsPublished: 5424,
+      mostPopularProtocol: { name: 'cloud', count: 51 },
+      mostPopularCategory: { name: 'tools', count: 45 },
+      protocolCounts: {
+        cloud: 51,
+        ble: 5,
+        lan: 45,
+        matter: 7,
+        zigbee: 14,
+        zwave: 3,
+        infrared: 3,
+        rf433: 1
+      },
+      categoryCounts: {
+        tools: 45,
+        localization: 2,
+        energy: 40,
+        security: 12,
+        appliances: 25,
+        internet: 21,
+        lights: 18,
+        climate: 34,
+        video: 3,
+        music: 5
+      }
+    },
+
     // 2026 Recap
     year2026Recap: {
       newApps: stats.year2026.newApps,

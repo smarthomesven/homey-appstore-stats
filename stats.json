@@ -135,6 +135,41 @@
     "video": 38,
     "localization": 24
   },
+  "year2025Recap": {
+    "newApps": 205,
+    "newDevelopers": 148,
+    "totalVersionsPublished": 5424,
+    "mostPopularProtocol": {
+      "name": "cloud",
+      "count": 51
+    },
+    "mostPopularCategory": {
+      "name": "tools",
+      "count": 45
+    },
+    "protocolCounts": {
+      "cloud": 51,
+      "ble": 5,
+      "lan": 45,
+      "matter": 7,
+      "zigbee": 14,
+      "zwave": 3,
+      "infrared": 3,
+      "rf433": 1
+    },
+    "categoryCounts": {
+      "tools": 45,
+      "localization": 2,
+      "energy": 40,
+      "security": 12,
+      "appliances": 25,
+      "internet": 21,
+      "lights": 18,
+      "climate": 34,
+      "video": 3,
+      "music": 5
+    }
+  },
   "year2026Recap": {
     "newApps": 805,
     "newDevelopers": 414,

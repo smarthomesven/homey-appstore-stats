@@ -222,14 +222,17 @@
                     <div class="year-stat">
                         <div class="year-stat-label">New Apps</div>
                         <div class="year-stat-value" id="recap-newApps">-</div>
+                        <div class="year-stat-label" id="recap-newApps-comparison"></div>
                     </div>
                     <div class="year-stat">
                         <div class="year-stat-label">New Developers</div>
                         <div class="year-stat-value" id="recap-newDevs">-</div>
+                        <div class="year-stat-label" id="recap-newDevs-comparison"></div>
                     </div>
                     <div class="year-stat">
                         <div class="year-stat-label">Versions Published</div>
                         <div class="year-stat-value" id="recap-versions">-</div>
+                        <div class="year-stat-label" id="recap-versions-comparison"></div>
                     </div>
                     <div class="year-stat">
                         <div class="year-stat-label">Most Popular Protocol</div>
@@ -365,23 +368,54 @@
             document.getElementById('loading').style.display = 'none';
             document.getElementById('content').style.display = 'block';
             
+            const formatYearOverYear = (current, previous) => {
+                const difference = current - previous;
+                if (difference === 0) {
+                    return 'Same as last year';
+                }
+                return `${Math.abs(difference)} ${difference > 0 ? 'more' : 'less'} than last year`;
+            };
+
             // 2026 Year Recap
             if (data.year2026Recap) {
                 document.getElementById('recap-newApps').textContent = data.year2026Recap.newApps;
                 document.getElementById('recap-newDevs').textContent = data.year2026Recap.newDevelopers;
                 document.getElementById('recap-versions').textContent = data.year2026Recap.totalVersionsPublished;
                 
+                if (data.year2025Recap) {
+                    document.getElementById('recap-newApps-comparison').textContent = formatYearOverYear(
+                        data.year2026Recap.newApps,
+                        data.year2025Recap.newApps
+                    );
+                    document.getElementById('recap-newDevs-comparison').textContent = formatYearOverYear(
+                        data.year2026Recap.newDevelopers,
+                        data.year2025Recap.newDevelopers
+                    );
+                    document.getElementById('recap-versions-comparison').textContent = formatYearOverYear(
+                        data.year2026Recap.totalVersionsPublished,
+                        data.year2025Recap.totalVersionsPublished
+                    );
+                }
+
                 if (data.year2026Recap.mostPopularProtocol) {
+                    const protocol = data.year2026Recap.mostPopularProtocol;
                     document.getElementById('recap-protocol').textContent = data.year2026Recap.mostPopularProtocol.name;
-                    document.getElementById('recap-protocol-count').textContent = `${data.year2026Recap.mostPopularProtocol.count} apps`;
+                    const countComparison = data.year2025Recap
+                        ? ` · ${formatYearOverYear(protocol.count, data.year2025Recap.protocolCounts[protocol.name] || 0)}`
+                        : '';
+                    document.getElementById('recap-protocol-count').textContent = `${protocol.count} apps${countComparison}`;
                 } else {
                     document.getElementById('recap-protocol').textContent = 'N/A';
                     document.getElementById('recap-protocol-count').textContent = '';
                 }
                 
                 if (data.year2026Recap.mostPopularCategory) {
+                    const category = data.year2026Recap.mostPopularCategory;
                     document.getElementById('recap-category').textContent = data.year2026Recap.mostPopularCategory.name;
-                    document.getElementById('recap-category-count').textContent = `${data.year2026Recap.mostPopularCategory.count} apps`;
+                    const countComparison = data.year2025Recap
+                        ? ` · ${formatYearOverYear(category.count, data.year2025Recap.categoryCounts[category.name] || 0)}`
+                        : '';
+                    document.getElementById('recap-category-count').textContent = `${category.count} apps${countComparison}`;
                 } else {
                     document.getElementById('recap-category').textContent = 'N/A';
                     document.getElementById('recap-category-count').textContent = '';
