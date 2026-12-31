@@ -1,11 +1,11 @@
 {
-  "totalApps": 1862,
-  "totalDrivers": 7265,
-  "totalDevelopers": 851,
+  "totalApps": 1969,
+  "totalDrivers": 7892,
+  "totalDevelopers": 885,
   "mostFrequentlyUpdatedApp": {
     "appId": "com.eufylife.security",
     "name": "Eufy Security",
-    "versions": 621
+    "versions": 622
   },
   "topAuthors": [
     {
@@ -15,7 +15,12 @@
     },
     {
       "name": "Sven Serlier",
-      "count": 40,
+      "count": 43,
+      "verified": false
+    },
+    {
+      "name": "Henri Dominique Rapin",
+      "count": 22,
       "verified": false
     },
     {
@@ -25,17 +30,12 @@
     },
     {
       "name": "Martijn Poppen",
-      "count": 18,
+      "count": 19,
       "verified": false
     },
     {
-      "name": "Declan Rice",
-      "count": 17,
-      "verified": false
-    },
-    {
-      "name": "Henri Dominique Rapin",
-      "count": 16,
+      "name": "Bretislav Kubesa",
+      "count": 15,
       "verified": false
     },
     {
@@ -44,8 +44,8 @@
       "verified": true
     },
     {
-      "name": "Bretislav Kubesa",
-      "count": 14,
+      "name": "Declan Rice",
+      "count": 15,
       "verified": false
     },
     {
@@ -67,107 +67,108 @@
       "userId": null
     }
   ],
-  "averageTimeBetweenUpdatesDays": 60.63118676444747,
+  "averageTimeBetweenUpdatesDays": 59.80884109569989,
   "connectivityProtocols": {
-    "lan": 452,
-    "zigbee": 124,
-    "cloud": 417,
+    "lan": 489,
+    "zigbee": 126,
+    "cloud": 462,
     "matter": 37,
-    "ble": 54,
+    "ble": 59,
     "zwave": 95,
-    "rf433": 30,
-    "infrared": 21,
+    "rf433": 33,
+    "infrared": 22,
     "rf868": 1
   },
   "averageDriversPerApp": 5,
-  "averageDriversPerAppExact": 4.636247606892151,
-  "donationPercentage": 38.56068743286789,
+  "averageDriversPerAppExact": 4.74849578820698,
+  "donationPercentage": 37.2270187912646,
   "donationCount": {
-    "withDonation": 718,
-    "total": 1862
+    "withDonation": 733,
+    "total": 1969
   },
-  "appsWithDriversPercentage": 84.1031149301826,
-  "appsWithDriversCount": 1566,
-  "cloudAvailablePercentage": 12.996777658431794,
-  "cloudAvailableCount": 242,
-  "sourceAvailablePercentage": 42.0515574650913,
-  "sourceAvailableCount": 783,
-  "forumTopicPercentage": 44.951664876476904,
-  "forumTopicCount": 837,
-  "issuesUrlPercentage": 43.12567132116004,
-  "issuesUrlCount": 803,
-  "verifiedDevelopersPercentage": 40.77555816686251,
+  "appsWithDriversPercentage": 84.35754189944134,
+  "appsWithDriversCount": 1661,
+  "cloudAvailablePercentage": 12.34128999492128,
+  "cloudAvailableCount": 243,
+  "sourceAvailablePercentage": 42.35652615540884,
+  "sourceAvailableCount": 834,
+  "forumTopicPercentage": 45.099035043169124,
+  "forumTopicCount": 888,
+  "issuesUrlPercentage": 43.88014220416455,
+  "issuesUrlCount": 864,
+  "verifiedDevelopersPercentage": 39.548022598870055,
   "verifiedDevelopersCount": {
-    "verified": 347,
-    "total": 851
+    "verified": 350,
+    "total": 885
   },
   "topCapabilities": [
     {
       "name": "onoff",
-      "count": 3019
-    },
-    {
-      "name": "measure_battery",
-      "count": 1416
-    },
-    {
-      "name": "measure_power",
-      "count": 1271
+      "count": 3417
     },
     {
       "name": "dim",
-      "count": 1234
+      "count": 1523
+    },
+    {
+      "name": "measure_battery",
+      "count": 1474
+    },
+    {
+      "name": "measure_power",
+      "count": 1369
     },
     {
       "name": "measure_temperature",
-      "count": 1223
+      "count": 1297
     }
   ],
   "categories": {
-    "energy": 279,
-    "lights": 164,
-    "climate": 301,
-    "tools": 403,
-    "appliances": 330,
-    "security": 128,
-    "internet": 152,
-    "music": 46,
-    "video": 36,
-    "localization": 23
+    "energy": 292,
+    "lights": 169,
+    "climate": 330,
+    "tools": 437,
+    "appliances": 338,
+    "security": 138,
+    "internet": 153,
+    "music": 50,
+    "video": 38,
+    "localization": 24
   },
   "year2026Recap": {
-    "newApps": 228,
-    "newDevelopers": 154,
-    "totalVersionsPublished": 5545,
+    "newApps": 805,
+    "newDevelopers": 414,
+    "totalVersionsPublished": 19865,
     "mostPopularProtocol": {
-      "name": "lan",
-      "count": 64
+      "name": "cloud",
+      "count": 235
     },
     "mostPopularCategory": {
-      "name": "energy",
-      "count": 50
+      "name": "tools",
+      "count": 221
     },
     "protocolCounts": {
-      "lan": 64,
-      "cloud": 62,
-      "ble": 5,
-      "matter": 7,
-      "zigbee": 17,
+      "lan": 215,
+      "zigbee": 22,
+      "cloud": 235,
+      "ble": 34,
+      "matter": 9,
       "zwave": 3,
-      "infrared": 3,
-      "rf433": 1
+      "rf433": 12,
+      "infrared": 5,
+      "rf868": 1
     },
     "categoryCounts": {
-      "climate": 39,
-      "tools": 49,
-      "energy": 50,
-      "security": 12,
-      "appliances": 27,
-      "internet": 22,
-      "lights": 19,
-      "video": 3,
-      "music": 6,
-      "localization": 1
+      "energy": 137,
+      "appliances": 117,
+      "security": 65,
+      "tools": 221,
+      "lights": 47,
+      "internet": 36,
+      "music": 16,
+      "climate": 151,
+      "localization": 4,
+      "video": 11
     }
   }
 }
